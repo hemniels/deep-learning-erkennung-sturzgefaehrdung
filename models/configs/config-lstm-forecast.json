@@ -1,0 +1,13 @@
+{
+    "tensor_path": "data/processed/ltmm_sequences.pt",
+    "model": "lstm",
+    "task": "forecast",
+    "epochs": 30,
+    "batch_size": 64,
+    "lr": 0.001,
+    "hidden_dim": 64,
+    "num_layers": 4,
+    "dropout": 0.2,
+    "l1_lambda": 0.005,
+    "weight_decay": 0.01
+}

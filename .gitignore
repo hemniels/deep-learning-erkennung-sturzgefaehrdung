@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.dat
+*.hea 
+*.xlsx
+*.npy
+*.pth
+*.png
+*.tex
+*.pt 
+*.pkl
